@@ -1,0 +1,30 @@
+# FastAPI Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LLM Integration
+ollama==0.1.6
+
+# Vector Database & Embeddings
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Web Scraping
+beautifulsoup4==4.12.3
+lxml==5.1.0
+selenium==4.17.2
+webdriver-manager==4.0.1
+requests==2.31.0
+
+# Job Scheduling
+APScheduler==3.10.4
+
+# Utilities
+httpx==0.25.2
+python-multipart==0.0.6
+
+# NumPy version fix for compatibility with sentence-transformers and chromadb
+numpy<2.0,>=1.24.0
