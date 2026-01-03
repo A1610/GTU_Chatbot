@@ -61,3 +61,5 @@ htmlcov/
 # Temp files
 *.tmp
 *.bak
+node_modules/
+.env
